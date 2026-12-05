@@ -1,0 +1,97 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [8 0 R 9 0 R 10 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 5127 >>
+stream
+BT /F2 24 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 746 Tm (BHAVANAND JUPALLI) Tj ET
+BT /F2 11 Tf 0.10 0.27 0.34 rg 1 0 0 1 45 725 Tm (AI ENGINEER) Tj ET
+BT /F1 9.4 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 708 Tm (San Francisco Bay Area) Tj ET
+BT /F1 9.4 Tf 0.12 0.28 0.35 rg 1 0 0 1 163 708 Tm (jupallibhavanand@gmail.com) Tj ET
+BT /F1 9.4 Tf 0.12 0.28 0.35 rg 1 0 0 1 45 695 Tm (github.com/JupalliBhavanand) Tj ET
+BT /F1 9.4 Tf 0.12 0.28 0.35 rg 1 0 0 1 193 695 Tm (linkedin.com/in/bhavanandjupalli) Tj ET
+BT /F2 10.5 Tf 0.10 0.27 0.34 rg 1 0 0 1 45 674 Tm (SUMMARY) Tj ET
+0.69 0.76 0.78 RG 0.45 w 45 669 m 567 669 l S
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 655 Tm (AI engineer and TapSynk founder building conversational agents, local LLM workflows, and real-time computer) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 640.9 Tm (vision. Experienced in taking AI projects from simulation and model integration to working product demos.) Tj ET
+BT /F2 10.5 Tf 0.10 0.27 0.34 rg 1 0 0 1 45 616.8 Tm (RESEARCH EXPERIENCE) Tj ET
+0.69 0.76 0.78 RG 0.45 w 45 611.8 m 567 611.8 l S
+BT /F2 10.8 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 597.8 Tm (AI Research Assistant | University of the Pacific) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 582.8 Tm (Х) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 582.8 Tm (Built a miniature autonomous navigation prototype in Unity for people who are blind or visually impaired. Used) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 568.6999999999999 Tm (a Deep Q-Network \(DQN\) policy to select navigation actions from fused sensor observations.) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 553.0999999999999 Tm (Х) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 553.0999999999999 Tm (Integrated YOLOv8 object detection, MiDaS depth estimation, DeepLabV3 free-space segmentation, and nine) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 538.9999999999999 Tm (ultrasonic inputs. Connected Unity to the Python inference pipeline over TCP.) Tj ET
+BT /F2 10.5 Tf 0.10 0.27 0.34 rg 1 0 0 1 45 513.3999999999999 Tm (SELECTED AI ENGINEERING PROJECTS) Tj ET
+0.69 0.76 0.78 RG 0.45 w 45 508.39999999999986 m 567 508.39999999999986 l S
+BT /F2 10.8 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 494.39999999999986 Tm (TapSynk | Founder and Full-Stack AI Engineer) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 479.39999999999986 Tm (Х) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 479.39999999999986 Tm (Built an NFC-to-AI workflow that opens a business's website-trained voice or chat agent to qualify leads and) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 465.29999999999984 Tm (book meetings. Integrated Gemini, Next.js, Supabase, and Stripe.) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 449.6999999999998 Tm (Х) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 449.6999999999998 Tm (Reached 33+ early users, 10 paying subscribers, and two paying B2B beta teams.) Tj ET
+BT /F2 10.8 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 431.0999999999998 Tm (AstroMesh | Multi-Agent Orbital Safety Simulation) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 416.0999999999998 Tm (Х) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 416.0999999999998 Tm (Built a simulation that detects close approaches, proposes avoidance maneuvers, and independently verifies) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 401.9999999999998 Tm (them before execution. The demo models 16 satellites and 64 debris objects.) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 386.39999999999975 Tm (Х) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 386.39999999999975 Tm (Shared simulation telemetry across a Three.js scene and an optional NVIDIA Isaac Sim viewer. Used Python,) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 372.2999999999997 Tm (NVIDIA Nemotron, and Crusoe Managed Inference.) Tj ET
+BT /F2 10.8 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 353.6999999999997 Tm (Edith | Self-Hosted LLM Agent and Vector Memory CLI) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 338.6999999999997 Tm (Х) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 338.6999999999997 Tm (Built local job-tailoring and outreach workflows with Qwen 2.5 and Ollama. Developed a CLI for inspecting) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 55 324.5999999999997 Tm (pgvector-backed memory and retrieval. Used Python, MCP, and Playwright.) Tj ET
+BT /F2 10.5 Tf 0.10 0.27 0.34 rg 1 0 0 1 45 298.99999999999966 Tm (TECHNICAL SKILLS) Tj ET
+0.69 0.76 0.78 RG 0.45 w 45 293.99999999999966 m 567 293.99999999999966 l S
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 279.99999999999966 Tm (Python, TypeScript, SQL, PyTorch, OpenCV, Unity, Next.js, FastAPI, Supabase, pgvector, Ollama, MCP,) Tj ET
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 265.89999999999964 Tm (YOLOv8, MiDaS, DeepLabV3, reinforcement learning, sensor fusion) Tj ET
+BT /F2 10.5 Tf 0.10 0.27 0.34 rg 1 0 0 1 45 241.79999999999964 Tm (EDUCATION) Tj ET
+0.69 0.76 0.78 RG 0.45 w 45 236.79999999999964 m 567 236.79999999999964 l S
+BT /F1 10.5 Tf 0.10 0.13 0.17 rg 1 0 0 1 45 222.79999999999964 Tm (M.S. in Computer Science | University of the Pacific | May 2026 | GPA: 3.7/4.0) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (Bhavanand Jupalli - AI Engineer Resume) /Author (Bhavanand Jupalli) >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [163.00 705.00 286.50 718.00] /Border [0 0 0] /A << /S /URI /URI (mailto:jupallibhavanand@gmail.com) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [45.00 692.00 168.50 705.00] /Border [0 0 0] /A << /S /URI /URI (https://github.com/JupalliBhavanand) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [193.00 692.00 328.75 705.00] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/bhavanandjupalli/) >> >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000286 00000 n 
+0000000383 00000 n 
+0000000485 00000 n 
+0000005663 00000 n 
+0000005760 00000 n 
+0000005919 00000 n 
+0000006079 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R /Info 7 0 R >>
+startxref
+6251
+%%EOF
